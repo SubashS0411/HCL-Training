@@ -9,5 +9,6 @@ public class ChapterOneExercises {
             System.out.println();
         }
         System.out.println("----");
+
     }
 }
