@@ -11,8 +11,10 @@ public class ChapterThreeExercise {
 //        Program4();
 //        Program5();
 //        Program6();
-        Program7();
+//        Program7();
+        Program8();
     }
+
 
 //2. Write a program that generates a random number, x, between 1 and 50, a random number y
 //between 2 and 5, and computes x y .
@@ -84,6 +86,22 @@ public class ChapterThreeExercise {
 //    17. A year is a leap year if it is divisible by 4, except that years divisible by 100 are not leap years
 //unless they are also divisible by 400. Ask the user to enter a year, and, using the // operator,
 //determine how many leap years there have been between 1600 and that year.
+public static void Program8(){
+    Scanner sc = new Scanner(System.in);
+
+    System.out.print("Enter a year: ");
+    int year = sc.nextInt();
+    int count=0;
+    for (int i = 1600; i <=year ; i+=4) {
+        if(i%100!=0|| i%400==0) count++;
+    }
+    System.out.println("Count: "+count);
+}
+
+//    19. Write a program that draws “modular rectangles” like the ones below. The user specifies the
+//width and height of the rectangle, and the entries start at 0 and increase typewriter fashion
+//from left to right and top to bottom, but are all done mod 10. Below are examples of a 3 × 5
+//rectangle and a 4 × 8
     public static void Program7(){
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter height (rows): ");
