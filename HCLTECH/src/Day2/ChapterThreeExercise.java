@@ -10,7 +10,8 @@ public class ChapterThreeExercise {
 //        Program3();
 //        Program4();
 //        Program5();
-        Program6();
+//        Program6();
+        Program7();
     }
 
 //2. Write a program that generates a random number, x, between 1 and 50, a random number y
@@ -77,6 +78,27 @@ public class ChapterThreeExercise {
             double sine=Math.sin(radians);
             double cosine=Math.cos(radians);
             System.out.println(angle+"---"+sine+" "+cosine);
+        }
+    }
+
+//    17. A year is a leap year if it is divisible by 4, except that years divisible by 100 are not leap years
+//unless they are also divisible by 400. Ask the user to enter a year, and, using the // operator,
+//determine how many leap years there have been between 1600 and that year.
+    public static void Program7(){
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter height (rows): ");
+        int height = sc.nextInt();
+
+        System.out.print("Enter width (columns): ");
+        int width = sc.nextInt();
+        int num=0;
+        for (int i = 0; i < height; i++) {
+            for (int j = 0; j < width; j++) {
+                System.out.print(num%10+" ");
+                num++;
+
+            }
+            System.out.println();
         }
     }
 
