@@ -90,8 +90,12 @@ public class EmployeeData {
         emp3.printFullName();
         emp3.printWhetherFresherOrExperience();
         emp3.printSalaryAfterSalary();
-
-
+        EmployeeData[] allEmployees={emp1,emp2,emp3};
+        EmployeeData topSalary=findHighestSalary(allEmployees);
+        System.out.println("High Paid Person");
+        topSalary.printFullName();
+        System.out.println("Dept: "+topSalary.getDept());
+        System.out.println("HighestSalary: "+topSalary.getSalary());
     }
 }
 
