@@ -13,6 +13,7 @@ public class Volume {
         System.out.println("Volume of rectangule: " + rectPrismCalc.getVolumeRect());
         VolumeCalc trianglePrismCalc = new VolumeCalc(3, 4, 5, 10);
         System.out.println("Volume of triangule: " + trianglePrismCalc.getVolumeTriangule());
+        System.out.println();
     }
 }
 
@@ -47,10 +48,10 @@ class VolumeCalc {
         this.prismHeight = prismHeight;
     }
     public int getVolumeCube() {
-        return cubeSide * cubeSide * cubeSide;
+        return cubeSide*cubeSide*cubeSide;
     }
     public int getVolumeRect() {
-        return rectBaseArea * rectHeight;
+        return rectBaseArea*rectHeight;
     }
     public int getVolumeCuboid() {
         return cuboidLength * cuboidWidth * cuboidHeight;
