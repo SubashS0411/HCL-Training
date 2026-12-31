@@ -60,7 +60,7 @@ public class EmployeeData {
             System.out.println("Employee is fresher: "+age);
         }
         else{
-            System.out.println("Employee is Experienced"+age);
+            System.out.println("Employee is Experienced: "+age);
         }
     }
     public void printSalaryAfterSalary(){
@@ -86,15 +86,16 @@ public class EmployeeData {
         emp2.printFullName();
         emp2.printWhetherFresherOrExperience();
         emp2.printSalaryAfterSalary();
-        EmployeeData emp3=new EmployeeData("Rahul","R","AIML",30,80000);
+        EmployeeData emp3=new EmployeeData("Rahul","R","AIML",38,80000);
         emp3.printFullName();
         emp3.printWhetherFresherOrExperience();
         emp3.printSalaryAfterSalary();
         EmployeeData[] allEmployees={emp1,emp2,emp3};
         EmployeeData topSalary=findHighestSalary(allEmployees);
-        System.out.println("High Paid Person");
+        System.out.println("----High Paid Person----");
         topSalary.printFullName();
         System.out.println("Dept: "+topSalary.getDept());
+        System.out.println("Age: "+topSalary.getAge());
         System.out.println("HighestSalary: "+topSalary.getSalary());
     }
 }
