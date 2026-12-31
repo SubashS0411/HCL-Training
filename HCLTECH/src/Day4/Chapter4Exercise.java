@@ -8,7 +8,7 @@ public class Chapter4Exercise {
         temperatureConvertor(sc);
     }
     public static void temperatureConvertor(Scanner sc) {
-        int temp=25;
+        int temp=sc.nextInt();
         System.out.println("Enter the unit: C or F");
         String unit=sc.next();
         if(unit.equalsIgnoreCase("C")){
@@ -21,5 +21,18 @@ public class Chapter4Exercise {
             System.out.println("Invalid unit. Please enter C/Celsius or F/Fahrenheit.");
         }
         }
+
+    public static void temperatureClassifier(Scanner sc) {
+        double temp=25;
+        if(temp<-273.15){
+            System.out.println("Temperature is Invalid");
+            return;
+        } else if (temp==-273.15) {
+            System.out.println("Temperature is absolute zero");
+            return;
+        } else  {
+            
+        }
+    }
     }
 
